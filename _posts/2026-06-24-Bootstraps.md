@@ -6,7 +6,7 @@ mathjax: true
  <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
  
  
- *This post is in development.  Also, as usual, I wrote everything myself, but Claude Code made the applets*
+ *Small changes!  Also, as usual, I wrote everything myself, but Claude Code made the applets*
  
 # Motivating Story
 
@@ -95,7 +95,7 @@ I've recreated the analogy that was in every presentation - Order what you know 
 
 
 
-It's been a few months, and I've been noticing this patern everywhere.  LLMs are probablistic models.  They create new and creative answers to queries, and the same question might get quite different results.... or do they?  If you are working with LLM output, you might also have noticed that they seem less creative than they once did.  Every student in my Machine Learning class independantly chose 42 for their random seed.  Teh same word constructs appear in mutiple papers.
+It's been a few months, and I've been noticing this patern everywhere.  LLMs are probablistic models.  They create new and creative answers to queries, and the same question might get quite different results.... or do they?  If you are working with LLM output, you might also have noticed that they seem less creative than they once did.  Every student in my Machine Learning class independantly chose 42 for their random seed.  The same word constructs appear in mutiple papers.
 
 I've got a hypothesis of what is going on.
 
@@ -131,7 +131,7 @@ Try sampling and resampling, over and over:
 </iframe>
 
 
-Play with different values, constantly resampling from the previous resample.  Most of the time, it will converge to a homogensous population - that is, alll the balls will look the same.  
+Play with different values, constantly resampling from the previous resample.  Most of the time, it will converge to a homogeneous population - that is, alll the balls will look the same.  
 
 
 
@@ -141,7 +141,7 @@ Play with different values, constantly resampling from the previous resample.  M
 <br>
 </h5>
 
-In this case, we've started with a *hetereogeneous* population - a uniform distribution of coloured balls.  Eventually this converges to a row of all one colour.  Which colour?  It's impossible to tell at the begining, but with small enough balols, you can find out.
+In this case, we've started with a *hetereogeneous* population - a uniform distribution of coloured balls.  Eventually this converges to a row of all one colour.  Which colour?  It's impossible to tell at the begining, but with small enough balls, you can find out.
 
 If we start with more balls, does it improve?
 
@@ -208,3 +208,4 @@ I'm still thinking about this. We can calculate explicit formulae showing why th
 * [https://gemini.google.com/app/aecbe44a7834a3eb](https://gemini.google.com/app/aecbe44a7834a3eb)
 * My guess on why 42 is always the random number is that it is in some [`sklearn`](https://scikit-learn.org/stable/index.html) documentation, but probably from Douglas Adams classis "Hitchhikers Guide to the Galaxy"
 * My best guess on the restaurant analogy is that it came from Richard Feynman.  Here's a recent Nature article explaining.  [https://www.nature.com/articles/d41586-026-00821-4](https://www.nature.com/articles/d41586-026-00821-4) Note:  you will need a Nature subscription.
+* Rules-based-AI.  I see this one alot, and I've been told it comes from the gaming industry.  See this fun article about the "AI" in the original Legend of Zelda (basically, an If-Then preprogrammed decision tree.)[https://retrotechdreams.com/from-rules-to-deep-learning-how-game-ai-evolved-through-the-classics/]
