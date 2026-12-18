@@ -6,9 +6,10 @@ mathjax: true
  <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
  
  
- # An Existential Dilemma
  
->"It is a melancholy experience for a professional mathematician to find himself writing about mathematics. The function of a mathematician is to do something, to prove new theorems, to add to mathematics, and not to talk about what he or other mathematicians have done. Statesmen despise publicists, painters despise art-critics, and physiologists, physicists, or mathematicians have usually similar feelings; there is no scorn more profound, or on the whole more justifiable, than that of the men who make for the men who explain. Exposition, criticism, appreciation, is work for second-rate minds." "_A Mathematician's Apology_", G.H. Hardy, 1940
+# An Existential Dilemma
+ 
+> "It is a melancholy experience for a professional mathematician to find himself writing about mathematics. The function of a mathematician is to do something, to prove new theorems, to add to mathematics, and not to talk about what he or other mathematicians have done. Statesmen despise publicists, painters despise art-critics, and physiologists, physicists, or mathematicians have usually similar feelings; there is no scorn more profound, or on the whole more justifiable, than that of the men who make for the men who explain. Exposition, criticism, appreciation, is work for second-rate minds." "_A Mathematician's Apology_", G.H. Hardy, 1940
  
 I pulled my old copy of "A mathematician's aplology" off of the shelf, thinking "Hey, I bet Hardy would have something to say about an AI proving the Riemann Hypothesis!".  I opened the book, and decided that typing the quote would be boring.  Instead, I snapped a photo of page 61, and fed it to my AI Assistent, Claude (or rather, the new Claude Duet).  Almost instantly, the typed quote was ready to paste into this post.  Claude lives on my phone, and can also get data almost instantly to the parts of my compter that I give it access to.
 
